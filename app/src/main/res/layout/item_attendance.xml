@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/guestNameText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Guest Name"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                tools:text="John Doe" />
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Status"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="4dp"
+                android:background="@drawable/bg_status"
+                tools:text="Active" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/checkInText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check-in: "
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            tools:text="Check-in: 2024-01-15 14:30" />
+
+        <TextView
+            android:id="@+id/checkOutText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check-out: "
+            android:textSize="14sp"
+            android:layout_marginTop="2dp"
+            tools:text="Check-out: 2024-01-15 16:45" />
+
+        <TextView
+            android:id="@+id/durationText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Duration: "
+            android:textSize="14sp"
+            android:layout_marginTop="2dp"
+            tools:text="Duration: 2:15:00" />
+
+        <TextView
+            android:id="@+id/purposeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Purpose: "
+            android:textSize="14sp"
+            android:layout_marginTop="2dp"
+            tools:text="Purpose: Business Meeting" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/checkOutButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Check Out"
+            android:layout_marginTop="12dp"
+            android:layout_gravity="end"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            tools:visibility="visible" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
