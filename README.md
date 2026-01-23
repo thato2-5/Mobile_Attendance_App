@@ -138,10 +138,6 @@ The app requires the following permissions:
 - `POST_NOTIFICATIONS`: For push notifications
 - `WAKE_LOCK`: For background task scheduling
 
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ## Support
 
 For support and questions:
@@ -150,5 +146,4 @@ For support and questions:
 
 ---
 
-**Note**: This app is designed for event organizers to efficiently manage guest attendance. Ensure proper backend API setup before deployment.</content>
-<parameter name="filePath">/workspaces/Mobile_Attendance_App/README.md
+**Note**: This app is designed for event organizers to efficiently manage guest attendance. Ensure proper backend API setup before deployment.
